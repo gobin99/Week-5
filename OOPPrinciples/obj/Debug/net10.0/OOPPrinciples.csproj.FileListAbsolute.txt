@@ -1,0 +1,14 @@
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.deps.json
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.runtimeconfig.json
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.dll
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/bin/Debug/net10.0/OOPPrinciples.pdb
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.AssemblyInfoInputs.cache
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.AssemblyInfo.cs
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.csproj.CoreCompileInputs.cache
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.dll
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/refint/OOPPrinciples.dll
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.pdb
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/OOPPrinciples.genruntimeconfig.cache
+/Users/krishnachhantyal/Desktop/c#/Week5/OOPPrinciples/obj/Debug/net10.0/ref/OOPPrinciples.dll
